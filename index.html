@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Deck — Flashcard Quiz App</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="brand">CodeAlpha · Task 1</div>
+<h1>Study Deck</h1>
+
+<div class="deck-wrap">
+  <div class="tab-row">
+    <div class="tab" id="deckTab">Deck</div>
+    <button class="manage-btn" id="toggleManager">Manage cards</button>
+  </div>
+  <div class="card-stage" id="cardStage"></div>
+  <div class="controls" id="controls" style="display:none;">
+    <button class="nav-btn" id="prevBtn" title="Previous">&#8249;</button>
+    <button class="show-btn" id="showBtn">Show answer</button>
+    <button class="nav-btn" id="nextBtn" title="Next">&#8250;</button>
+  </div>
+  <div class="counter" id="counter"></div>
+</div>
+
+<div class="manager" id="manager" style="display:none;">
+  <h2>Manage cards</h2>
+  <div class="add-form">
+    <label id="formLabel">Add a new card</label>
+    <textarea id="qInput" placeholder="Question"></textarea>
+    <textarea id="aInput" placeholder="Answer"></textarea>
+    <div class="form-actions">
+      <button class="btn btn-primary" id="saveBtn">Add card</button>
+      <button class="btn btn-ghost" id="cancelBtn" style="display:none;">Cancel</button>
+    </div>
+  </div>
+  <div class="card-list" id="cardList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
